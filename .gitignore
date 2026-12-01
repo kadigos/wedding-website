@@ -1,10 +1,13 @@
 node_modules
 .env*
+.DS_Store
 .next
 next-env.d.ts
 /dist/
 .vinext/
 .cloudflare/
+.idea/
+*.tsbuildinfo
 
 # wrangler files
 .wrangler
