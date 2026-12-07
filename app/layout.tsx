@@ -6,6 +6,9 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: translations.en.pageTitle,
   description: translations.en.pageDescription,
+  icons: {
+    icon: { url: "/favicon.svg", type: "image/svg+xml" },
+  },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

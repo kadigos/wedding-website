@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <clipPath id="round"><circle cx="32" cy="32" r="29"/></clipPath>
+  <circle cx="32" cy="32" r="31" fill="#3e3027"/>
+  <circle cx="32" cy="32" r="28.5" fill="#fffaf4"/>
+  <g clip-path="url(#round)">
+    <!-- Bride's veil and gown -->
+    <path d="M5 61c1-26 5-43 19-46 14 3 18 20 19 46H5Z" fill="#d2b9a1"/>
+    <path d="M10 61c2-13 6-20 14-21 8 1 12 8 14 21H10Z" fill="#fffaf4"/>
+    <circle cx="24" cy="27" r="9" fill="#d9ad8b"/>
+    <path d="M15 28c0-10 3-15 9-15s9 5 9 15l-4-4-2-5c-3 4-7 6-12 6v3Z" fill="#765640"/>
+
+    <!-- Groom's head and tailored jacket -->
+    <path d="M27 61c2-15 7-22 16-22s14 7 16 22H27Z" fill="#3e3027"/>
+    <path d="m37 41 6 8 6-8 4 20H33l4-20Z" fill="#fffaf4"/>
+    <path d="m43 48 3 4-3 8-3-8 3-4Z" fill="#a98568"/>
+    <circle cx="43" cy="27" r="9" fill="#c79c7d"/>
+    <path d="M34 28c0-10 3-15 9-15s9 5 9 15l-4-5c-3 2-7 3-14 3v2Z" fill="#3e3027"/>
+  </g>
+</svg>
